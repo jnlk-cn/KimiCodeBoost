@@ -15,7 +15,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ### Changed
 
-- Complete rebrand from Superpowers to **KimiCodeBoost**, an independent plugin dedicated to Kimi Code CLI.
+- 首个公开发布的 KimiCodeBoost 版本。本项目基于 [Superpowers](https://github.com/obra/superpowers) 仓库，针对 Kimi Code CLI 进行了全面适配、中文触发词优化与改进。
 - Renamed bootstrap skill from `using-superpowers` to `using-kimicodeboost`.
 - Removed agent-specific compatibility; plugin now targets only Kimi Code CLI.
 - Replaced `.superpowers/` local state directory with `.kimicodeboost/`.

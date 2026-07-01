@@ -8,6 +8,8 @@
 
 KimiCodeBoost 是一套面向 Kimi Code 的软件开发方法论与可组合技能库。它通过 Markdown + YAML frontmatter 格式的 "skill" 文件，引导 agent 在正确时机自动执行头脑风暴、TDD、系统调试、代码评审、分支收尾等工作流。
 
+本仓库源于 [Superpowers](https://github.com/obra/superpowers)，是专为 Kimi Code CLI 重新设计、裁剪和本地化的改进版本。
+
 本仓库**仅兼容 Kimi Code**，不再维护其他 agent runtime 的插件清单或 hook。
 
 当前版本：`6.0.3`（通过 `.version-bump.json` 与 `scripts/bump-version.sh` 同步）。

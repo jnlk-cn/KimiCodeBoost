@@ -2,6 +2,8 @@
 
 在 [Kimi Code](https://github.com/MoonshotAI/kimi-code) 中使用 KimiCodeBoost 的完整指南。
 
+> 本插件基于 [Superpowers](https://github.com/obra/superpowers) 改进而来，专为 Kimi Code CLI 做深度适配。
+>
 > 官方 Kimi Code 插件文档：https://www.kimi.com/code/docs/kimi-code-cli/customization/plugins.html
 
 ## 安装

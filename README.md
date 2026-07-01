@@ -6,6 +6,8 @@
 >
 > 由 [jnlk-cn](https://github.com/jnlk-cn) 维护，采用 MIT 许可证。
 
+本项目基于 [Superpowers](https://github.com/obra/superpowers) 仓库，是针对 Kimi Code CLI 进行深度适配与中文触发词优化的改进版本。
+
 KimiCodeBoost 通过一组可组合的技能（skills）和初始引导指令，让 Kimi Code 在合适的时机自动采用正确的工作流：从需求澄清、设计评审、测试驱动开发，到子代理并行执行、代码评审与分支收尾。
 
 ## 兼容性
