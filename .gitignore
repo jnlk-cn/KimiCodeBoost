@@ -1,0 +1,16 @@
+.worktrees/
+.private-journal/
+.kimicodeboost/
+.DS_Store
+node_modules/
+inspo
+triage/
+
+# Cloned Kimi Code CLI source used only as a local reference for schema mapping.
+# It is not part of this plugin and should never be committed.
+kimi-code/
+
+# Eval harness lives in its own repository, cloned into evals/ for local
+# development (see README.md / CONTRIBUTING.md). It is not part of the published
+# plugin, so the whole directory is ignored here.
+evals/
