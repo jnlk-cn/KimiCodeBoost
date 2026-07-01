@@ -113,7 +113,7 @@ uv run drill run triggering-test-driven-development
 
 - **版本同步：** `scripts/bump-version.sh <new-version>` 更新 `.version-bump.json` 中声明的所有文件。`--check` 检测版本漂移，`--audit` 扫描遗漏的版本字符串。需要 `jq`。
 - **Shell lint：** `scripts/lint-shell.sh [--all] [--format] [files...]` 对 shell 文件运行 `shellcheck`（可选 `shfmt`）。
-- **无 GitHub Actions 工作流；** 测试在本地或用户自己的 pre-commit / CI 中运行。
+- **GitHub Actions：** `.github/workflows/ci.yml` 在 push/PR 时运行 manifest、shell lint 和版本同步检查；`.github/workflows/release.yml` 在推送 `v*.*.*` 标签时自动创建 release 并附带 `kimicodeboost-<version>.zip`。
 
 ## 安全与隐私
 

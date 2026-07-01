@@ -1,5 +1,7 @@
 # KimiCodeBoost
 
+![CI](https://github.com/jnlk-cn/KimiCodeBoost/actions/workflows/ci.yml/badge.svg)
+
 > 一个专为 [Kimi Code CLI](https://github.com/MoonshotAI/kimi-code) 设计的插件包，提供中文优化的软件开发工作流技能库。
 >
 > 由 [jnlk-cn](https://github.com/jnlk-cn) 维护，采用 MIT 许可证。
@@ -95,6 +97,20 @@ description: 用户想要构建某个功能、项目或组件，但需求还不�
 ### 本地开发
 
 Kimi Code 会把插件拷贝到 `$KIMI_CODE_HOME/plugins/managed/<id>/` 运行。直接编辑原始源目录不会生效，需重新安装或使用本地路径重新安装。
+
+### 安装指定版本
+
+```text
+/plugins install https://github.com/jnlk-cn/KimiCodeBoost.git/releases/tag/v6.0.3
+```
+
+将 `v6.0.3` 替换为 [Releases](https://github.com/jnlk-cn/KimiCodeBoost/releases) 页面上的目标版本号。
+
+### 版本与更新日志
+
+- 当前版本：`6.0.3`
+- 完整变更记录：[CHANGELOG.md](CHANGELOG.md)
+- 每个 release 都会附带打包好的 `kimicodeboost-<version>.zip`
 
 ## 基础工作流
 
