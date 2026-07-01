@@ -1,6 +1,6 @@
-# Visual Companion 指南
+# 视觉助手指南
 
-基于浏览器的可视化头脑风暴伴侣，用于展示原型、图表和选项。
+基于浏览器的可视化头脑风暴助手，用于展示原型、图表和选项。
 
 ## 何时使用
 
@@ -33,7 +33,7 @@
 ## 启动会话
 
 ```bash
-# Start AFTER the user approves the companion. --open auto-opens their browser on
+# Start AFTER the user approves the assistant. --open auto-opens their browser on
 # the first screen; --project-dir persists mockups and enables same-port restart.
 scripts/start-server.sh --project-dir /path/to/project --open
 

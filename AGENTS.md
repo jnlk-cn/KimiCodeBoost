@@ -118,8 +118,8 @@ uv run drill run triggering-test-driven-development
 ## 安全与隐私
 
 - **本地引导：** Kimi Code 通过 `.kimi-plugin/plugin.json` 的 `sessionStart.skill` 加载 `using-kimicodeboost` 引导。注入过程不联系外部服务。
-- **无远程遥测：** KimiCodeBoost 已移除 brainstorming 可视化伴侣的远程遥测。伴侣不再从外部服务器加载 logo 或图片，仅显示本地文本标识（`KimiCodeBoost v{version}`）。不需要任何遥测禁用环境变量。
-- **可视化伴侣仍是纯本地 HTTP/WebSocket 服务器**，仅用于在浏览器中展示原型、图表与选项；除本地浏览器标签页外，不向任何第三方服务发送项目、提示词或交互数据。
+- **无远程遥测：** KimiCodeBoost 已移除 brainstorming 视觉助手的远程遥测。视觉助手不再从外部服务器加载 logo 或图片，仅显示本地文本标识（`KimiCodeBoost v{version}`）。不需要任何遥测禁用环境变量。
+- **视觉助手仍是纯本地 HTTP/WebSocket 服务器**，仅用于在浏览器中展示原型、图表与选项；除本地浏览器标签页外，不向任何第三方服务发送项目、提示词或交互数据。
 - **不要编辑用户文件：** 真实集成通过 Kimi Code 自身的安装机制交付引导与 skill。切勿作为移植或修复的一部分手动编辑用户全局配置。
 
 ## 贡献与 Pull Request

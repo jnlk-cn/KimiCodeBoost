@@ -13,7 +13,7 @@
 #   --url-host <host>     Hostname shown in returned URL JSON.
 #   --idle-timeout-minutes <n>  Shut down after n minutes idle (default 240 = 4h).
 #   --open                Auto-open the browser on the first screen (use only
-#                         after the user approves the visual companion).
+#                         after the user approves the visual assistant).
 #   --foreground          Run server in the current terminal (no backgrounding).
 #   --background          Force background mode (overrides auto-foreground on harnesses that reap background processes).
 

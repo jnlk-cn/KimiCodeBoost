@@ -156,4 +156,4 @@ digraph brainstorming {
 关于 UI 话题的问题不自动等于视觉问题。"在这个上下文中 personality 指什么？"是概念问题——用终端。"哪种向导布局更好？"是视觉问题——用浏览器。
 
 如果用户同意使用可视化助手，在继续前请阅读详细指南：
-`skills/brainstorming/visual-companion.md`
+`skills/brainstorming/visual-assistant.md`
